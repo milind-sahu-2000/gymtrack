@@ -26,14 +26,14 @@ cd ../frontend            # second terminal
 npm install
 npm run dev               # http://localhost:5173
 ```
-## GitHub Pages deployment
+<!-- ## GitHub Pages deployment
 **Public site:** https://milind-sahu-2000.github.io/gymtrack/
 
 The public React frontend is built and deployed automatically whenever changes are pushed to `main`. GitHub Pages is configured to use GitHub Actions; if you need to enable it again, open **Settings → Pages → Build and deployment** and select **GitHub Actions**.
 
 GitHub Pages hosts only the static frontend. The Express API and MySQL database are not hosted yet and must be deployed separately before sign-in or other API features can work. Once you have a real, publicly reachable API URL, add a repository variable named `VITE_API_URL` with that API's base URL (without an example or placeholder URL), then run the **Deploy GymTrack to GitHub Pages** workflow from the Actions tab so the frontend rebuilds with it. Set the deployed backend's `CORS_ORIGIN` to `https://milind-sahu-2000.github.io`. Until then, the live login page reports that its API is not configured. Never put database credentials or JWT secrets in frontend variables; use your backend host's secret manager.
 
-**Upgrading an existing database without losing data:** run `npm run migrate` in `backend` (it only adds what is missing and can be run more than once). Take a backup first: `mysqldump -u root -p gymtrack > gymtrack-backup.sql`. Only use `npm run seed` on a fresh, empty setup, because it wipes all tables.
+**Upgrading an existing database without losing data:** run `npm run migrate` in `backend` (it only adds what is missing and can be run more than once). Take a backup first: `mysqldump -u root -p gymtrack > gymtrack-backup.sql`. Only use `npm run seed` on a fresh, empty setup, because it wipes all tables. -->
 
 ## Pages
 - **Dashboard** (every role): sidebar layout, a card per section using the full screen width.
